@@ -1,0 +1,14 @@
+C:\Users\ClassTime\source\repos\classtask1\classtask1\obj\Debug\net8.0\classtask1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ClassTime\source\repos\classtask1\classtask1\obj\Debug\net8.0\classtask1.AssemblyInfoInputs.cache
+C:\Users\ClassTime\source\repos\classtask1\classtask1\obj\Debug\net8.0\classtask1.AssemblyInfo.cs
+C:\Users\ClassTime\source\repos\classtask1\classtask1\obj\Debug\net8.0\classtask1.csproj.CoreCompileInputs.cache
+C:\Users\ClassTime\source\repos\classtask1\classtask1\bin\Debug\net8.0\classtask1.exe
+C:\Users\ClassTime\source\repos\classtask1\classtask1\bin\Debug\net8.0\classtask1.deps.json
+C:\Users\ClassTime\source\repos\classtask1\classtask1\bin\Debug\net8.0\classtask1.runtimeconfig.json
+C:\Users\ClassTime\source\repos\classtask1\classtask1\bin\Debug\net8.0\classtask1.dll
+C:\Users\ClassTime\source\repos\classtask1\classtask1\bin\Debug\net8.0\classtask1.pdb
+C:\Users\ClassTime\source\repos\classtask1\classtask1\obj\Debug\net8.0\classtask1.dll
+C:\Users\ClassTime\source\repos\classtask1\classtask1\obj\Debug\net8.0\refint\classtask1.dll
+C:\Users\ClassTime\source\repos\classtask1\classtask1\obj\Debug\net8.0\classtask1.pdb
+C:\Users\ClassTime\source\repos\classtask1\classtask1\obj\Debug\net8.0\classtask1.genruntimeconfig.cache
+C:\Users\ClassTime\source\repos\classtask1\classtask1\obj\Debug\net8.0\ref\classtask1.dll
